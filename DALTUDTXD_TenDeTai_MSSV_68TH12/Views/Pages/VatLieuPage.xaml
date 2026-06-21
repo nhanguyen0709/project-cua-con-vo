@@ -1,0 +1,77 @@
+﻿<Page x:Class="DALTUDTXD_TenDeTai_MSSV_68TH12.Views.Pages.VatLieuPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:local="clr-namespace:DALTUDTXD_TenDeTai_MSSV_68TH12.Views.Pages"
+      mc:Ignorable="d"
+      d:DesignHeight="500" d:DesignWidth="700"
+      Title="VatLieuPage">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="20">
+
+            <TextBlock Text="1. VẬT LIỆU"
+                       FontSize="20" FontWeight="Bold"
+                       Margin="0,0,0,15"/>
+
+            <!-- Bê tông -->
+            <GroupBox Header="Bê tông" Margin="0,0,0,10">
+                <Grid Margin="10">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="160"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Text="Cấp bê tông:" VerticalAlignment="Center"/>
+                    <ComboBox x:Name="cmbConcrete" Grid.Column="1"
+                              SelectionChanged="CmbConcrete_SelectionChanged"/>
+
+                    <TextBlock Grid.Row="1" Text="Rb (MPa):" VerticalAlignment="Center"/>
+                    <TextBlock x:Name="lblRb" Grid.Row="1" Grid.Column="1" VerticalAlignment="Center"/>
+
+                    <TextBlock Grid.Row="2" Text="Eb (MPa):" VerticalAlignment="Center"/>
+                    <TextBlock x:Name="lblEb" Grid.Row="2" Grid.Column="1" VerticalAlignment="Center"/>
+                </Grid>
+            </GroupBox>
+
+            <!-- Cốt thép -->
+            <GroupBox Header="Cốt thép" Margin="0,0,0,15">
+                <Grid Margin="10">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="160"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Text="Mác thép:" VerticalAlignment="Center"/>
+                    <ComboBox x:Name="cmbSteel" Grid.Column="1"
+                              SelectionChanged="CmbSteel_SelectionChanged"/>
+
+                    <TextBlock Grid.Row="1" Text="Rs (MPa):" VerticalAlignment="Center"/>
+                    <TextBlock x:Name="lblRs" Grid.Row="1" Grid.Column="1" VerticalAlignment="Center"/>
+
+                    <TextBlock Grid.Row="2" Text="Rsc (MPa):" VerticalAlignment="Center"/>
+                    <TextBlock x:Name="lblRsc" Grid.Row="2" Grid.Column="1" VerticalAlignment="Center"/>
+
+                    <TextBlock Grid.Row="3" Text="Es (MPa):" VerticalAlignment="Center"/>
+                    <TextBlock x:Name="lblEs" Grid.Row="3" Grid.Column="1" VerticalAlignment="Center"/>
+                </Grid>
+            </GroupBox>
+
+            <TextBlock x:Name="lblThongBao"
+                       FontStyle="Italic" Foreground="#FF2E7D32"
+                       Margin="0,5,0,0"/>
+        </StackPanel>
+    </ScrollViewer>
+</Page>

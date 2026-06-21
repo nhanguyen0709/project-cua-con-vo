@@ -1,0 +1,55 @@
+﻿<UserControl x:Class="DALTUDTXD_TenDeTai_MSSV_68TH12.Views.UserControls.UC_Ribbon"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="clr-namespace:DALTUDTXD_TenDeTai_MSSV_68TH12.Views.UserControls"
+             mc:Ignorable="d"
+             d:DesignHeight="150" d:DesignWidth="800">
+    <Grid>
+        <Ribbon Grid.Row="0" SelectedIndex="0" Background="#FFDDE7F4">
+
+            <!-- ============ TAB 1: DỮ LIỆU THIẾT KẾ ============ -->
+            <RibbonTab Header="Dữ liệu thiết kế">
+                <RibbonGroup Header="Nhập dữ liệu">
+                    <RibbonButton x:Name="rbt_VatLieu" Label="Vật liệu"
+                                  Click="rbt_VatLieu_Click"
+                                  LargeImageSource="/Assets/Icons/VatLieu.png"/>
+                    <RibbonButton x:Name="rbt_KichThuoc" Label="Kích thước"
+                                  Click="rbt_KichThuoc_Click"
+                                  LargeImageSource="/Assets/Icons/KichThuoc.png"/>
+                    <RibbonButton x:Name="rbt_NoiLuc" Label="Nội lực"
+                                  Click="rbt_NoiLuc_Click"
+                                  LargeImageSource="/Assets/Icons/NoiLuc.png"/>
+                </RibbonGroup>
+
+                <RibbonGroup Header="Etabs Api">
+                    <RibbonButton x:Name="rbt_KetNoiEtabs" Label="Kết nối Etabs"
+                                  Click="rbt_KetNoiEtabs_Click"
+                                  LargeImageSource="/Assets/Icons/KetNoiEtabs.png"/>
+                    <RibbonCheckBox Label="Lấy dữ liệu tự động"/>
+                </RibbonGroup>
+            </RibbonTab>
+
+            <!-- ============ TAB 2: TÍNH TOÁN ============ -->
+            <RibbonTab Header="Tính toán">
+                <RibbonGroup Header="Thực hiện">
+                    <RibbonButton x:Name="rbt_TinhToan" Label="Tính toán cột tròn"
+                                  Click="rbt_TinhToan_Click"
+                                  LargeImageSource="/Assets/Icons/TinhToan.png"/>
+                </RibbonGroup>
+            </RibbonTab>
+
+            <!-- ============ TAB 3: TRỢ GIÚP ============ -->
+            <RibbonTab Header="Trợ giúp">
+                <RibbonGroup Header="Hỗ trợ">
+                    <RibbonButton x:Name="rbt_TroGiup" Label="Trợ giúp"
+                                  Click="rbt_TroGiup_Click"
+                                  LargeImageSource="/Assets/Icons/TroGiup.png"/>
+                </RibbonGroup>
+            </RibbonTab>
+
+        </Ribbon>
+
+    </Grid>
+</UserControl>

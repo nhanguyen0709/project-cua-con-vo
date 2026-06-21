@@ -1,0 +1,22 @@
+﻿<Page x:Class="DALTUDTXD_TenDeTai_MSSV_68TH12.Views.Pages.TroGiupPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:local="clr-namespace:DALTUDTXD_TenDeTai_MSSV_68TH12.Views.Pages"
+      mc:Ignorable="d"
+      d:DesignHeight="400" d:DesignWidth="700"
+      Title="TroGiupPage">
+
+    <Grid Background="#FFF5F5F5">
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+            <TextBlock Text="🛈 TRỢ GIÚP" FontSize="28" FontWeight="Bold"
+                       HorizontalAlignment="Center" Margin="0,0,0,15"/>
+            <TextBlock Text="Phần này đang được xây dựng."
+                       FontSize="16" HorizontalAlignment="Center" Foreground="#FF666666"/>
+            <TextBlock Text="Quy trình sử dụng: Dữ liệu thiết kế → Tính toán"
+                       FontSize="14" HorizontalAlignment="Center"
+                       Margin="0,10,0,0" Foreground="#FF888888"/>
+        </StackPanel>
+    </Grid>
+</Page>
